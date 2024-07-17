@@ -3,4 +3,4 @@ Welcome to the sqltest wiki!
 
 Example:
 
-![TEST](\image.png "Tienda")
+![TEST](https://github.com/AlexPic3/sqltest/blob/main/images/Tienda.png "Tienda")
