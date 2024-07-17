@@ -3,4 +3,4 @@ Welcome to the sqltest wiki!
 
 Example:
 
-![ER TEST](\image.png "TEST ER")
+![TEST](\image.png "Tienda")
